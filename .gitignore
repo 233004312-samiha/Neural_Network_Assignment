@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+Problem_Set_01_CNN/train/
+Problem_Set_01_CNN/test/
+Problem_Set_01_CNN/val/
